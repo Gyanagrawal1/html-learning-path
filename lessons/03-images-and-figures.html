@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Images and Figures</title>
+  </head>
+  <body>
+    <main>
+      <h1>Images and figures</h1>
+      <p>An image uses the void element <code>&lt;img&gt;</code>; it has no closing tag.</p>
+
+      <!-- Replace the URL with an image you own or are allowed to use. -->
+      <figure>
+        <img
+          src="https://placehold.co/640x360?text=Mountain+at+sunrise"
+          alt="A placeholder showing a mountain at sunrise"
+          width="640"
+          height="360"
+          loading="lazy">
+        <figcaption>A figure groups an image with its caption.</figcaption>
+      </figure>
+
+      <h2>Alternative text</h2>
+      <p>Describe the useful information in an image. If the image is decorative and adds no information, use an empty alternative: <code>alt=""</code>.</p>
+
+      <h2>Responsive image choices</h2>
+      <!-- The browser can choose a source that fits the screen and resolution. -->
+      <picture>
+        <source media="(min-width: 800px)" srcset="https://placehold.co/1200x500?text=Wide+image">
+        <img src="https://placehold.co/600x400?text=Small+image" alt="Example of a responsive image source" width="600" height="400">
+      </picture>
+    </main>
+  </body>
+</html>

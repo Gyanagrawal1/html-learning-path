@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Semantic Page Layout</title>
+  </head>
+  <body>
+    <!-- header is introductory content for the page or a section. -->
+    <header>
+      <p><a href="#main-content">Skip to the main content</a></p>
+      <p>HTML Practice Journal</p>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#articles">Articles</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Use one main landmark for the unique content of the page. -->
+    <main id="main-content">
+      <h1>My learning journal</h1>
+      <section id="about">
+        <h2>About this journal</h2>
+        <p>I am learning to make clear, meaningful web pages with HTML.</p>
+      </section>
+
+      <section id="articles" aria-labelledby="articles-heading">
+        <h2 id="articles-heading">Recent articles</h2>
+        <!-- An article makes sense on its own, even outside this page. -->
+        <article>
+          <h3>My first web page</h3>
+          <p>I learned how a document has a head and a body.</p>
+          <p>Published <time datetime="2025-01-15">January 15, 2025</time>.</p>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <p>Created as an HTML learning exercise.</p>
+    </footer>
+  </body>
+</html>

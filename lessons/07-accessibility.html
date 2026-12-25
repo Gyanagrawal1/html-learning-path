@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Accessible HTML</title>
+  </head>
+  <body>
+    <a href="#main-content">Skip to main content</a>
+    <header>
+      <h1>Accessible HTML habits</h1>
+      <nav aria-label="Lesson sections">
+        <ul>
+          <li><a href="#structure">Structure</a></li>
+          <li><a href="#controls">Controls</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section id="structure">
+        <h2>Meaningful structure</h2>
+        <p>Use headings in a logical hierarchy and choose elements for what they mean.</p>
+        <p><a href="https://www.w3.org/WAI/fundamentals/accessibility-intro/">Read an introduction to web accessibility</a>.</p>
+      </section>
+
+      <section id="controls">
+        <h2>Named controls</h2>
+        <form action="#" method="get">
+          <label for="search">Search this example</label>
+          <input id="search" name="q" type="search">
+          <button type="submit">Search</button>
+        </form>
+      </section>
+
+      <section aria-labelledby="status-heading">
+        <h2 id="status-heading">Page status</h2>
+        <!-- A time element gives machines a consistent date value. -->
+        <p>Last updated <time datetime="2025-01-15">January 15, 2025</time>.</p>
+      </section>
+    </main>
+
+    <footer><p>Tip: try using the page with only a keyboard.</p></footer>
+  </body>
+</html>

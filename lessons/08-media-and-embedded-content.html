@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Media and Embedded Content</title>
+  </head>
+  <body>
+    <main>
+      <h1>Media and embedded content</h1>
+
+      <section>
+        <h2>Audio</h2>
+        <p>Add an audio file you have permission to use. The controls let visitors play, pause, and adjust the sound.</p>
+        <audio controls>
+          <source src="media/example-audio.mp3" type="audio/mpeg">
+          <source src="media/example-audio.ogg" type="audio/ogg">
+          Your browser does not support audio. <a href="media/example-audio.mp3">Download the audio</a>.
+        </audio>
+      </section>
+
+      <section>
+        <h2>Video with captions</h2>
+        <p>Provide captions so people who cannot hear the audio can follow along.</p>
+        <video controls width="640" height="360" poster="media/video-poster.jpg">
+          <source src="media/example-video.mp4" type="video/mp4">
+          <track kind="captions" src="media/example-captions.vtt" srclang="en" label="English" default>
+          Your browser does not support video.
+        </video>
+      </section>
+
+      <section>
+        <h2>Embedded page</h2>
+        <!-- The title tells assistive technology what this frame contains. -->
+        <iframe
+          src="https://example.com"
+          title="Example.com demonstration page"
+          width="640"
+          height="360"
+          loading="lazy">
+        </iframe>
+      </section>
+
+      <p>Media files referenced above are examples; add your own files at those paths or change the URLs.</p>
+    </main>
+  </body>
+</html>

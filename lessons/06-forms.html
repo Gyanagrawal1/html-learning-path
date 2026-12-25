@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HTML Forms</title>
+  </head>
+  <body>
+    <main>
+      <h1>HTML forms</h1>
+      <p>A form collects information. This example is for learning and does not send data to a server.</p>
+
+      <form action="#" method="get">
+        <p>
+          <label for="visitor-name">Your name</label>
+          <input id="visitor-name" name="name" autocomplete="name" required>
+        </p>
+
+        <p>
+          <label for="visitor-email">Email address</label>
+          <input id="visitor-email" name="email" type="email" autocomplete="email" required>
+        </p>
+
+        <p>
+          <label for="topic">Favorite HTML topic</label>
+          <select id="topic" name="topic">
+            <option value="structure">Page structure</option>
+            <option value="forms">Forms</option>
+            <option value="accessibility">Accessibility</option>
+          </select>
+        </p>
+
+        <fieldset>
+          <legend>How are you learning?</legend>
+          <label><input type="checkbox" name="learning" value="reading"> Reading</label>
+          <label><input type="checkbox" name="learning" value="practice"> Practicing</label>
+        </fieldset>
+
+        <p>
+          <label for="comments">Questions or notes</label>
+          <textarea id="comments" name="comments" rows="4" cols="40"></textarea>
+        </p>
+
+        <button type="submit">Preview form submission</button>
+      </form>
+
+      <p>Labels make controls easier to understand and activate. The browser checks required and email fields before submitting.</p>
+    </main>
+  </body>
+</html>

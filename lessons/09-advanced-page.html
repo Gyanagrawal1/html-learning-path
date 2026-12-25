@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A complete example page that combines semantic HTML, accessible controls, and metadata.">
+    <title>HTML Field Notes</title>
+  </head>
+  <body>
+    <header>
+      <a href="#main-content">Skip to content</a>
+      <p><a href="./09-advanced-page.html">HTML Field Notes</a></p>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#article">Article</a></li>
+          <li><a href="#newsletter">Newsletter</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <article id="article">
+        <header>
+          <h1>Small steps make strong web pages</h1>
+          <p>By Alex Learner · <time datetime="2025-01-15">January 15, 2025</time></p>
+        </header>
+
+        <p>HTML gives content a structure that browsers and people can understand. Start with a clear title and an outline, then choose elements that fit the content.</p>
+
+        <section aria-labelledby="checklist-heading">
+          <h2 id="checklist-heading">A simple checklist</h2>
+          <ul>
+            <li>Set the document language and character encoding.</li>
+            <li>Use one clear page title and a logical heading outline.</li>
+            <li>Make links and form controls understandable out of context.</li>
+          </ul>
+        </section>
+
+        <aside aria-labelledby="tip-heading">
+          <h2 id="tip-heading">Quick tip</h2>
+          <p>Use the browser's view-source feature to compare HTML with the rendered page.</p>
+        </aside>
+
+        <!-- details and summary create a built-in disclosure without JavaScript. -->
+        <details>
+          <summary>What does semantic HTML mean?</summary>
+          <p>It means choosing elements that describe the purpose of the content, such as <code>&lt;nav&gt;</code> for navigation.</p>
+        </details>
+
+        <footer>
+          <p>Filed under <a href="#article">HTML basics</a>.</p>
+        </footer>
+      </article>
+
+      <section id="newsletter" aria-labelledby="newsletter-heading">
+        <h2 id="newsletter-heading">Join the practice list</h2>
+        <p>This sample form validates in the browser but does not store or send your information.</p>
+        <form action="#" method="get">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <button type="submit">Sign up</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>Built with HTML. Check your pages with a validator and a keyboard.</p>
+    </footer>
+  </body>
+</html>
